@@ -1,0 +1,15 @@
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.BusinessImpl\obj\Debug\DUNA.BusinessImpl.csproj.AssemblyReference.cache
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.BusinessImpl\obj\Debug\DUNA.BusinessImpl.csproj.CoreCompileInputs.cache
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.BusinessImpl\bin\Debug\DUNA.BusinessImpl.dll
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.BusinessImpl\bin\Debug\DUNA.BusinessImpl.pdb
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.BusinessImpl\bin\Debug\DUNA.BusinessEntity.dll
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.BusinessImpl\bin\Debug\DUNA.CrosscuttingUtiles.dll
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.BusinessImpl\bin\Debug\DUNA.DataAccessImpl.dll
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.BusinessImpl\bin\Debug\DUNA.BusinessEntity.pdb
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.BusinessImpl\bin\Debug\DUNA.CrosscuttingUtiles.pdb
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.BusinessImpl\bin\Debug\DUNA.DataAccessImpl.pdb
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.BusinessImpl\obj\Debug\DUNA.BusinessImpl.csproj.CopyComplete
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.BusinessImpl\obj\Debug\DUNA.BusinessImpl.dll
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.BusinessImpl\obj\Debug\DUNA.BusinessImpl.pdb
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.BusinessImpl\bin\Debug\DUNA.DataAccessCore.dll
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.BusinessImpl\bin\Debug\DUNA.DataAccessCore.pdb

@@ -1,0 +1,50 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>API Docs - Dunalastair</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        #redoc-container {
+            height: 100vh;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="redoc-container"></div>
+    <script src="Scripts/redoc.standalone.js"></script>
+    <script>
+        Redoc.init('/swagger/docs/v1', {
+            theme: {
+                colors: {
+                    primary: { main: '#007bff' },   // color principal
+                    text: { primary: '#333333' }
+                },
+                typography: {
+                    fontFamily: 'Arial, sans-serif',
+                    headings: { fontWeight: 'bold' }
+                },
+                sidebar: {
+                    backgroundColor: '#f9f9f9'
+                }
+            },
+            expandResponses: "200,201",  // expande automáticamente respuestas 200 y 201
+            hideDownloadButton: false,   // muestra botón "Download OpenAPI spec"
+            pathInMiddlePanel: true,     // paths centrados en panel principal
+            requiredPropsFirst: true     // muestra primero los campos obligatorios
+        }, document.getElementById('redoc-container'));
+    </script>
+
+
+
+
+
+    <!--<redoc spec-url='/swagger/docs/v1'></redoc>
+    <script src="Scripts/redoc.standalone.js"></script>-->
+</body>
+</html>

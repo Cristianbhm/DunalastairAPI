@@ -1,0 +1,6 @@
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.BusinessEntity\bin\Debug\DUNA.BusinessEntity.dll
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.BusinessEntity\bin\Debug\DUNA.BusinessEntity.pdb
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.BusinessEntity\obj\Debug\DUNA.BusinessEntity.csproj.AssemblyReference.cache
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.BusinessEntity\obj\Debug\DUNA.BusinessEntity.csproj.CoreCompileInputs.cache
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.BusinessEntity\obj\Debug\DUNA.BusinessEntity.dll
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.BusinessEntity\obj\Debug\DUNA.BusinessEntity.pdb

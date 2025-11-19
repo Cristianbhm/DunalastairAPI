@@ -1,0 +1,75 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>API Docs - Dunalastair</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        #redoc-container {
+            height: 100vh;
+        }
+    </style>
+</head>
+<body>
+
+    <div id="redoc-container"></div>
+    <script src="Scripts/redoc.standalone.js"></script>
+    <script>
+        Redoc.init('/swagger/docs/v1', {
+            theme: {
+                colors: {
+                    primary: { main: '#007bff' },   // color principal
+                    text: { primary: '#333333' }
+                },
+                typography: {
+                    fontFamily: 'Arial, sans-serif',
+                    headings: { fontWeight: 'bold' }
+                },
+                sidebar: {
+                    backgroundColor: '#f9f9f9'
+                }
+            },
+            expandResponses: "200,201,400",  // expande automáticamente respuestas 200, 201
+            hideDownloadButton: false,   // muestra botón "Download OpenAPI spec"
+            pathInMiddlePanel: true,     // paths centrados en panel principal
+            requiredPropsFirst: true,     // muestra primero los campos obligatorios
+
+             expandSingleSchemaField: true, // expande campos únicos
+            expandDefaultServerVariables: true, // muestra variables de servidor por defecto
+            requiredPropsFirst: true,      // propiedades obligatorias al principio
+            showExtensions: true,          // muestra extensiones x-*
+            sortPropsAlphabetically: true, // ordena propiedades alfabéticamente
+            onlyRequiredInSamples: false,  // solo campos requeridos en ejemplos
+            payloadSampleIdx: 0,           // índice de ejemplo de payload predeterminado
+            hideSingleRequestSampleTab: false, // muestra aunque haya un solo ejemplo
+            menuToggle: true,              // habilita el toggle de menú lateral
+            scrollYOffset: 60,             // espacio superior fijo al hacer scroll (útil si tienes navbar)
+
+            noAutoAuth: true,              // evita que se generen forms de autenticación automáticos
+            hideSecuritySection: false,    // oculta o muestra la sección de seguridad
+            hideSchemaTitles: false,       // oculta o muestra títulos de esquemas
+            untrustedSpec: false,          // fuerza modo seguro (para specs externas)
+            showObjectSchemaExamples: true,// muestra ejemplos para objetos
+            disableSearch: false,          // oculta buscador lateral
+            hideDownloadButton: false,     // oculta botón de descarga
+            scrollYOffset: 'navbar',       // evita que el encabezado tape el contenido
+
+            hideLoading: false,            // oculta la animación de carga
+            hideRequestPayloadSample: false, // muestra u oculta ejemplo de payload
+            hideResponseSchema: false,     // oculta esquema de respuesta
+            hideResponseTitle: false,      // oculta título de respuesta
+        }, document.getElementById('redoc-container'));
+    </script>
+
+
+
+
+
+    <!--<redoc spec-url='/swagger/docs/v1'></redoc>
+    <script src="Scripts/redoc.standalone.js"></script>-->
+</body>
+</html>

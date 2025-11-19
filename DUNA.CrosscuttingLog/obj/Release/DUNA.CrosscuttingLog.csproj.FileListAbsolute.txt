@@ -1,0 +1,6 @@
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.CrosscuttingLog\bin\Release\DUNA.CrosscuttingLog.dll
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.CrosscuttingLog\bin\Release\DUNA.CrosscuttingLog.pdb
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.CrosscuttingLog\obj\Release\DUNA.CrosscuttingLog.csproj.AssemblyReference.cache
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.CrosscuttingLog\obj\Release\DUNA.CrosscuttingLog.csproj.CoreCompileInputs.cache
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.CrosscuttingLog\obj\Release\DUNA.CrosscuttingLog.dll
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.CrosscuttingLog\obj\Release\DUNA.CrosscuttingLog.pdb

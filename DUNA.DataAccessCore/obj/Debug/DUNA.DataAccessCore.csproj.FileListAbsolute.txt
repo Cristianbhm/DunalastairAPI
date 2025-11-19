@@ -1,0 +1,13 @@
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.DataAccessCore\bin\Debug\DUNA.DataAccessCore.dll
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.DataAccessCore\bin\Debug\DUNA.DataAccessCore.pdb
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.DataAccessCore\obj\Debug\DUNA.DataAccessCore.csproj.AssemblyReference.cache
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.DataAccessCore\obj\Debug\DUNA.DataAccessCore.csproj.CoreCompileInputs.cache
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.DataAccessCore\obj\Debug\DUNA.DataAccessCore.dll
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.DataAccessCore\obj\Debug\DUNA.DataAccessCore.pdb
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.DataAccessCore\bin\Debug\DUNA.BusinessEntity.dll
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.DataAccessCore\bin\Debug\DUNA.BusinessEntity.pdb
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.DataAccessCore\obj\Debug\DUNA.DataAccessCore.csproj.CopyComplete
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.DataAccessCore\bin\Debug\DUNA.CrosscuttingLog.dll
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.DataAccessCore\bin\Debug\DUNA.CrosscuttingUtiles.dll
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.DataAccessCore\bin\Debug\DUNA.CrosscuttingLog.pdb
+D:\Proyectos\apiduna\ApiDunalastair\DUNA.DataAccessCore\bin\Debug\DUNA.CrosscuttingUtiles.pdb
